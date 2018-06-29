@@ -22,6 +22,7 @@ Potential obstacles:
 -	Scala grammar and structure
 -	Implementing parser
 -	Logistical problem in design classes
+
 Solution:
 -	Ask professor through LMS
 -	Read related documents
