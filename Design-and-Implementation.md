@@ -1,4 +1,4 @@
-##Language design
+## Language design
 - How does a user write programs in your language (e.g., do they type in commands, use a visual/graphical tool, speak, etc.)?
 
 In general, users type in commands to write programs in my language. They are asked to type down each steps with necessary details for program to run. The closest example will be Picobot in which users simply call each step for the robot to sweep.
@@ -30,7 +30,7 @@ My project will provide a tutorial page with most possible errors and solutions.
 
 Yes, Matlab and Walframe Alpha are two of the most influencial DSLs for this domain. However, those two DSLs concern bigger problems like economic models. My language has a more user-friendly grammar and is more Domain Specific.
 
-##Example computations
+## Example computations
 
 ```Scala
 DrawWithRuler(Point(0.5, 0.5), Point(0.7, 0.5)) 
@@ -48,7 +48,7 @@ If I run this program, I will get an arc with the center at (0.5, 0.5), radius o
 DrawWithCompass Point(0.5, 0.5) 0.5 Rotation 0, 70, CW
 ```
 
-##Language implementation
+## Language implementation
 (This page will be updated along with my process)
 
 - This language will be an external implementation. Because the language itself is considered complex to users. I want users to have their expected result with less, or zero, efforts on language itself.
@@ -57,5 +57,5 @@ DrawWithCompass Point(0.5, 0.5) 0.5 Rotation 0, 70, CW
 
 - Any other significant syntax design decisions would be updated in the future.
 
-###An overview of the architecture of my system
+### An overview of the architecture of my system
 For my language, I have front-end, middle-end and back-end. The front-end is where users type their steps. The middle-end is where the program *sorts* users code's verbs, nouns and adjectives into certain **classes** or **case classes**. The back-end is where the program finally *translates* users code into host language and runs for the result.
