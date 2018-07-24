@@ -22,3 +22,4 @@ What questions do you have for your critique partner? What feedback can they giv
 How much time did you spend on the project this week?
 
 - About 2.5 hours on Language design and implementation overview. 3 hours on Project itself. (For most of time, I am trying to solve the problem I stressed in the first question but still did not succeed.)
+dddd
