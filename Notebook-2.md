@@ -6,8 +6,7 @@ Another suggestion on manipulating shapes is intriguing. So I plan to add a new 
 ## Questions for you to answer
 - What is the most important issue for your project? For example, what design decision do you need to make, or what implementation issue are you trying to solve?
 
-So far Last week's problem still exists, which burns my most of time on researching. I learned that the ***case match*** only returns one output. So what I did before in ***interpreter.scala*** does not work. One possible way to solve that is using a list which contains all output actions. However, my trail was failed due to its complexity and other mystery grammar issues. So I decided to do the parser first and see what it will lead me to. Then there is another problem. When I try to put ```import scala.util.parsing.combinator._
-```, the font is gray (it is not imported). The scala version I have on my computer is 2.12.6. I googled how to import library but still could not solve the problem.
+So far Last week's problem still exists, which burns my most of time on researching. I learned that the ***case match*** only returns one output. So what I did before in ***interpreter.scala*** does not work. One possible way to solve that is using a list which contains all output actions. However, my trail was failed due to its complexity and other mystery grammar issues. So I decided to do the parser first and see what it will lead me to. Then there is another problem. When I try to put ```import scala.util.parsing.combinator._``` , the font is gray (it is not imported). The scala version I have on my computer is 2.12.6. I googled how to import library but still could not solve the problem.
 
 - What questions do you have for your critique partner? What feedback can they give you that would help you the most?
 
