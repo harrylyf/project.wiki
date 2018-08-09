@@ -5,17 +5,16 @@ To test the quality of my language implementation, I will do other example const
 
 ## Implementation plan
 Schedule for the project
-Finding a host language: June 22, 2018
-Implementing the semantics: July 5, 2018
-The parser: July 13, 2018
-Tools: July 18, 2018
-First(brief) evaluation: July 4, 2018
-Second evaluation: July 15, 2018
-Third evaluation: July 30, 2018
-Forth evaluation: August 10, 2018
-Video: August 25, 2018
-Final project: August 31, 2018
-
+- Finding a host language: June 22, 2018
+- Implementing the semantics: July 5, 2018
+- The parser: July 13, 2018
+- Tools: July 18, 2018
+- First(brief) evaluation: July 4, 2018
+- Second evaluation: July 15, 2018
+- Third evaluation: July 30, 2018
+- Forth evaluation: August 10, 2018
+- Video: August 25, 2018
+- Final project: August 31, 2018
 
 ## Contingency plan
 Potential obstacles:
