@@ -15,14 +15,14 @@ Graph {
   e -- a;  
 }
 ```
-
 it does not like any existing GPL while the code, like all other DSLs, is easy to understand. One thing language implementer needs to keep in mind is that DSL has to get as much close as possible to the domain problems, to eliminate unnecessary indirection and complexity [4]. The output of the above sample code is [here](https://graphs.grevian.org/resources/static/images/example1.png). A well-designed DSL has to contain a rational and proper grammatical forms. Take **ContextFree** as an example, this language covers expressions limited in generating certain pattern images. One example code: ```shape Blossom {CIRCLE [size 2] loop 6 [r 60] LeftOrRightFlower [size 0.4 y 3]}```[5]
  turns out to be easily understandable even without knowing anything about this language in prior. The grammar and function names are all daily words like circle, square and curve. These features make ContextFree a good tool for domain experts. 
 
 As mentioned before, despite the fact that the idea of DSL does not have much heat based on *Google search*, the potential of DSL is great. DSL can be seen as a bridge which connects implementers and domain experts. In that way, the domain experts can best use their ability to solve problems in their familiar language. 
 
 
-###References
+
+### References
 1. "How many people on earth know computer programming?", Quora. Accessed August 10, 2018. https://www.quora.com/How-many-people-on-earth-know-computer-programming.
 2.  “Domain-specific Language.” Wikipedia. June 19, 2018. Accessed June 20, 2018. https://en.wikipedia.org/wiki/Domain-specific_language.
 3. https://pioneer-dsl-2018.github.io/class/DSLs_Internal.pdf
