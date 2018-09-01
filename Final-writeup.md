@@ -1,3 +1,1 @@
-Doc version: https://github.com/harrylyf/project/blob/master/Final_Writeup_Harry.pdf
-
-Latex version: 
+Latex version: https://github.com/harrylyf/project/blob/master/DSL_Final_Paper.pdf
